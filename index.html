@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GREX</title>
+
+  <!-- Fuente Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="glass-container" role="main" aria-label="Tienda de ropa elegante">
+
+    <header>
+      <h1>GRÉX</h1>
+      <nav aria-label="Categorías de productos">
+        <ul>
+          <li><a href="#" data-category="hombre" class="active" aria-current="page">Hombre</a></li>
+          <li><a href="#" data-category="mujer">Mujer</a></li>
+          <li><a href="#" data-category="ninos">Niños</a></li>
+          <li><a href="#" data-category="accesorios">Accesorios</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="main-content">
+      <section class="left-panel">
+        <div class="filters" role="search" aria-label="Filtros de productos">
+          <input type="search" id="searchInput" placeholder="Buscar producto..." aria-label="Buscar producto" />
+          <select id="categoryFilter" aria-label="Filtrar por subcategoría">
+            <option value="">Todas las categorías</option>
+            <option value="camisetas">Camisetas</option>
+            <option value="pantalones">Pantalones</option>
+            <option value="accesorios">Accesorios</option>
+          </select>
+          <select id="priceFilter" aria-label="Ordenar por precio">
+            <option value="">Ordenar por precio</option>
+            <option value="bajo">Menor a Mayor</option>
+            <option value="alto">Mayor a Menor</option>
+          </select>
+        </div>
+
+        <div class="products" id="products" aria-live="polite" aria-label="Lista de productos">
+          <!-- Hombre -->
+          <article class="product" data-category="hombre" data-subcategory="camisetas" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Camiseta Hombre 1" />
+            <h3>Camiseta Básica Hombre</h3>
+            <p>$25</p>
+            <button type="button" aria-label="Añadir Camiseta Básica Hombre al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="hombre" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Hombre 1" />
+            <h3>Pantalón Formal Hombre</h3>
+            <p>$45</p>
+            <button type="button" aria-label="Añadir Pantalón Formal Hombre al carrito">Añadir al carrito</button>
+          </article>
+           <article class="product" data-category="hombre" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Hombre 1" />
+            <h3>Pantalón Formal Hombre</h3>
+            <p>$45</p>
+            <button type="button" aria-label="Añadir Pantalón Formal Hombre al carrito">Añadir al carrito</button>
+          </article>
+           <article class="product" data-category="hombre" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Hombre 1" />
+            <h3>Pantalón Formal Hombre</h3>
+            <p>$45</p>
+            <button type="button" aria-label="Añadir Pantalón Formal Hombre al carrito">Añadir al carrito</button>
+          </article>
+           <article class="product" data-category="hombre" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Hombre 1" />
+            <h3>Pantalón Formal Hombre</h3>
+            <p>$45</p>
+            <button type="button" aria-label="Añadir Pantalón Formal Hombre al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="hombre" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Corbata Hombre 1" />
+            <h3>Corbata Elegante</h3>
+            <p>$15</p>
+            <button type="button" aria-label="Añadir Corbata Elegante al carrito">Añadir al carrito</button>
+          </article>
+
+          <!-- Mujer -->
+          <article class="product" data-category="mujer" data-subcategory="camisetas" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Camiseta Mujer 1" />
+            <h3>Camiseta Floral Mujer</h3>
+            <p>$30</p>
+            <button type="button" aria-label="Añadir Camiseta Floral Mujer al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="mujer" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Mujer 1" />
+            <h3>Pantalón Palazzo Mujer</h3>
+            <p>$50</p>
+            <button type="button" aria-label="Añadir Pantalón Palazzo Mujer al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="mujer" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Bolso Mujer 1" />
+            <h3>Bolso de Mano</h3>
+            <p>$40</p>
+            <button type="button" aria-label="Añadir Bolso de Mano al carrito">Añadir al carrito</button>
+          </article>
+
+          <!-- Niños -->
+          <article class="product" data-category="ninos" data-subcategory="camisetas" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Camiseta Niño 1" />
+            <h3>Camiseta Divertida Niño</h3>
+            <p>$20</p>
+            <button type="button" aria-label="Añadir Camiseta Divertida Niño al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="ninos" data-subcategory="pantalones" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Pantalón Niño 1" />
+            <h3>Pantalón Cómodo Niño</h3>
+            <p>$25</p>
+            <button type="button" aria-label="Añadir Pantalón Cómodo Niño al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="ninos" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Gorra Niño 1" />
+            <h3>Gorra Colorida</h3>
+            <p>$10</p>
+            <button type="button" aria-label="Añadir Gorra Colorida al carrito">Añadir al carrito</button>
+          </article>
+
+          <!-- Accesorios -->
+          <article class="product" data-category="accesorios" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Reloj Elegante" />
+            <h3>Reloj Elegante</h3>
+            <p>$80</p>
+            <button type="button" aria-label="Añadir Reloj Elegante al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="accesorios" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Bufanda de Lana" />
+            <h3>Bufanda de Lana</h3>
+            <p>$20</p>
+            <button type="button" aria-label="Añadir Bufanda de Lana al carrito">Añadir al carrito</button>
+          </article>
+          <article class="product" data-category="accesorios" data-subcategory="accesorios" tabindex="0">
+            <img src="images/66f3b87a32987cc4bc220b94f3377077.jpg" alt="Gafas de Sol" />
+            <h3>Gafas de Sol</h3>
+            <p>$60</p>
+            <button type="button" aria-label="Añadir Gafas de Sol al carrito">Añadir al carrito</button>
+          </article>
+         
+</div>
+          
+
+        </div>
+      </section>
+
+      <aside class="cart" aria-label="Carrito de compras" role="complementary">
+        <h2>Carrito</h2>
+        <ul id="cartList" aria-live="polite" aria-relevant="additions removals"></ul>
+        <button id="buyBtn" type="button">Comprar</button>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
